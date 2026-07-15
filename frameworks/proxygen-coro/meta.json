@@ -1,0 +1,11 @@
+{
+  "display_name": "proxygen-coro",
+  "language": "C++",
+  "engine": "proxygen",
+  "type": "engine",
+  "description": "Meta's C++ HTTP library, coroutine server API (proxygen::coro). One handler served over HTTP/1.1, HTTP/2 (TLS + cleartext) and HTTP/3 (QUIC).",
+  "repo": "https://github.com/facebook/proxygen",
+  "enabled": true,
+  "tests": ["baseline", "pipelined", "limited-conn", "baseline-h2", "baseline-h2c", "baseline-h3"],
+  "maintainers": []
+}

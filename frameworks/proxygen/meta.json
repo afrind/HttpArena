@@ -1,0 +1,11 @@
+{
+  "display_name": "proxygen",
+  "language": "C++",
+  "engine": "proxygen",
+  "type": "engine",
+  "description": "Meta's C++ HTTP library. Classic HTTPServer (HTTP/1.1, HTTP/2) plus the HQServer sample for HTTP/3 over QUIC.",
+  "repo": "https://github.com/facebook/proxygen",
+  "enabled": true,
+  "tests": ["baseline", "pipelined", "limited-conn", "baseline-h2", "baseline-h3"],
+  "maintainers": []
+}
